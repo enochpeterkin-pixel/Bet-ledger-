@@ -47,7 +47,6 @@ hr{border:0;border-top:1px solid var(--line);margin:17px 0}
   <div class="panel">
     <h3>Recent betting slips</h3><div id="recent" class="empty">No bets recorded yet. Add your first Bet ID.</div>
   </div>
-  <p class="hint">All figures start at zero. Add your own starting bankroll under Settings. Pending slips are not included in settled profit/loss.</p>
 </section>
 <section id="add" class="view">
   <h2 id="formTitle">Add betting slip</h2>
@@ -90,8 +89,6 @@ hr{border:0;border-top:1px solid var(--line);margin:17px 0}
     <button class="secondary full" id="export">Download backup file</button>
     <label>Restore from backup file</label><input id="importFile" type="file" accept=".json,application/json">
     <p class="hint">Keep backup files in Google Drive or another safe location. Restoring replaces the records currently on this device.</p>
-    <hr><h3>Install app</h3><button class="secondary full" id="install" style="display:none">Install Bet Ledger</button>
-    <p class="hint" id="installHint">To install: open this app's secure website in Chrome, tap ⋮, then choose “Install app” or “Add to Home screen”. The PWA files must be hosted on HTTPS for offline installation.</p>
     <hr><button class="danger full" id="clear">Delete all tracker data</button>
     <p class="hint">This permanently clears local records. Download a backup first if you may need them.</p>
   </div>
